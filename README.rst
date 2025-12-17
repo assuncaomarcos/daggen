@@ -27,7 +27,7 @@ You can alternatively convert the task graph into a NetworkX' DiGraph:
    import daggen as dg
    import networkx as nx
 
-   dag = dag.DAG(seed=46, num_tasks=15)
+   dag = dg.DAG(seed=46, num_tasks=15)
    tasks, edges = dag.task_n_edge_tuples()
    net_dag = nx.DiGraph()
    net_dag.add_nodes_from(tasks)
